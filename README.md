@@ -1,6 +1,6 @@
 # Atlas Display & Moderation Platform
 
-An open-source, real-time message submission, community moderation, and channel display projection application. Created and open-sourced by [@clovea](https://reddit.com/u/clovea_xd).
+An open-source, real-time message submission, community moderation, and channel display projection application. Created and open-sourced by [@clovea](https://github.com/nitineeen).
 
 This project features:
 * **Interactive Submitter Dashboard**: Post text or YouTube links. YouTube links automatically parse and render as inline video players on the displays.
